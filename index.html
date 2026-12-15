@@ -110,13 +110,18 @@ h3 { font-size: clamp(1.65rem, 3vw, 2.45rem); line-height: 1.17; letter-spacing:
   figcaption { padding-block:.65rem; }
   figcaption strong { font-size:1.8rem; }
 }
+nav .resume-link { border: 1px solid var(--edge); border-radius: 4px; padding: .35rem .65rem; font-weight: 600; }
+@media (max-width: 500px) {
+  .top { flex-wrap: wrap; gap: .35rem .6rem; padding-block: .6rem; }
+  .top nav { flex-wrap: wrap; gap: .25rem .65rem; }
+}
 </style>
 </head>
 <body>
 <a class="skip" href="#work">Skip to selected work</a>
 <header class="top wrap">
   <a class="brand" href="#top" aria-label="Chirag Wadhwa, home"><span class="mark" aria-hidden="true">cw</span><span>Chirag Wadhwa</span></a>
-  <nav aria-label="Main navigation"><a href="#work">Work</a><a href="#contact">Contact</a></nav>
+  <nav aria-label="Main navigation"><a href="#work">Work</a><a href="#contact">Contact</a><a class="resume-link" href="Chirag-Wadhwa-Resume.pdf" download>Download résumé</a></nav>
 </header>
 <main id="top">
 <section class="hero wrap" aria-labelledby="name">
@@ -177,5 +182,5 @@ h3 { font-size: clamp(1.65rem, 3vw, 2.45rem); line-height: 1.17; letter-spacing:
   </section>
 </section>
 </main>
-<footer class="wrap contact" id="contact"><div><p class="eyebrow"><span class="rule"></span>Contact</p><h2>Get in touch.</h2></div><div class="contact-links"><a href="mailto:chiragwadhwa23@gmail.com">chiragwadhwa23@gmail.com</a><a href="https://www.linkedin.com/in/chiragwadhwa23/">LinkedIn</a></div></footer>
+<footer class="wrap contact" id="contact"><div><p class="eyebrow"><span class="rule"></span>Contact</p><h2>Get in touch.</h2></div><div class="contact-links"><a href="mailto:chiragwadhwa23@gmail.com">chiragwadhwa23@gmail.com</a><a href="tel:+919868873337">+91-9868873337</a><a href="https://www.linkedin.com/in/chiragwadhwa23/">LinkedIn</a></div></footer>
 </body></html>
